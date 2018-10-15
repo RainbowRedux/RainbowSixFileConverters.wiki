@@ -7,6 +7,7 @@ SOB files store static models. Much of the format is documented here [SOB File F
 Notes:
 * Blender does not like importing normals as far as I have read, so the blender importer does not import normals.
 * OBJ files do not support vertex colors, so vertex colors are dropped in that format.
+* OBJ files currently don't output any material information.
 * Blenders material definitions are almost complete, but some information is not setup. Mostly I expect the target engine to recreate materials from the output JSON file.
 * Currently there is no correction for rotation or coordinate space.
 * Alpha parameter in material definition needs to be confirmed
