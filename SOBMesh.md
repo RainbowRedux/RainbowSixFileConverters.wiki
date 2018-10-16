@@ -12,3 +12,4 @@ Notes:
 * Currently there is no correction for rotation or coordinate space.
 * Alpha parameter in material definition needs to be confirmed
 * Blender usage instructions coming later, when I am more familiar with Blender, especially knowing how to properly package & distribute a plugin.
+* I believe smoothing groups are stored in the format near the bottom, however, these don't import into blender yet.
