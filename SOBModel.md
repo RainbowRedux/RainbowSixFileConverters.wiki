@@ -2,7 +2,7 @@
 
 Supported Versions: 0, 1, 2
 
-SOB files store static models. Much of the format is documented here [SOB File Format](https://github.com/AlexKimov/RSE-file-formats/wiki/SOB-File-Format). Minor differences may appear in my converters.
+SOB files store static meshes. Much of the format is documented here [SOB File Format](https://github.com/AlexKimov/RSE-file-formats/wiki/SOB-File-Format). Minor differences may appear in my converters.
 
 Notes:
 * Blender does not like importing normals as far as I have read, so the blender importer does not import normals.
