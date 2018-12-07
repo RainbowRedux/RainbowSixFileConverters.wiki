@@ -11,4 +11,3 @@ Notes:
 * Blenders material definitions are almost complete, but some information is not setup. Mostly I expect the target engine to recreate materials from the output JSON file.
 * Alpha parameter in material definition needs to be confirmed
 * Blender usage instructions coming later, when I am more familiar with Blender, especially knowing how to properly package & distribute a plugin.
-* I believe smoothing groups are stored in the format near the bottom, however, these don't import into blender yet.
