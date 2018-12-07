@@ -9,7 +9,6 @@ Notes:
 * OBJ files do not support vertex colors, so vertex colors are dropped in that format.
 * OBJ files currently don't output any material information.
 * Blenders material definitions are almost complete, but some information is not setup. Mostly I expect the target engine to recreate materials from the output JSON file.
-* Currently there is no correction for rotation or coordinate space.
 * Alpha parameter in material definition needs to be confirmed
 * Blender usage instructions coming later, when I am more familiar with Blender, especially knowing how to properly package & distribute a plugin.
 * I believe smoothing groups are stored in the format near the bottom, however, these don't import into blender yet.
