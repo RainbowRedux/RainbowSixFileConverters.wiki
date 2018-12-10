@@ -4,7 +4,7 @@ Supported Versions: 0, 1, 2
 
 RSB is a bitmap image format for textures with 256 colours, or 16-32 bit colors. Much of the format is documented here [RSB File Format](https://github.com/AlexKimov/RSE-file-formats/wiki/RSB-File-Format). Minor differences may appear in my converters.
 
-By default my scripts will output read in Image.RSB and output Image.PNG, and if a palette version exists, Image-256.PNG
+By default my scripts will read in Image.RSB and output Image.PNG, and if a palette version exists, Image-256.PNG
 
 
 Notes:
