@@ -10,18 +10,13 @@ See this page for more information on currently decoded file formats.
 
 # Project Links
 
-File Format documentation:
-https://github.com/AlexKimov/RSE-file-formats
+[[File Format documentation|https://github.com/AlexKimov/RSE-file-formats]]
 
-Python Libraries for importing to various engines/tools:
-https://github.com/boristsr/RainbowSixFileConverters
+[[Python Libraries for importing to various engines/tools|https://github.com/boristsr/RainbowSixFileConverters]]
 
-Texture Upscaling:
-https://github.com/boristsr/TextureUpscalingPipeline
+[[Texture Upscaling Pipeline tools|https://github.com/boristsr/TextureUpscalingPipeline]]
 
-Wiki:
-There are some MD files in the repository which would be best converted to wiki pages.
-https://github.com/boristsr/RainbowSixFileConverters/wiki
+[[Wiki|https://github.com/boristsr/RainbowSixFileConverters/wiki]]
 
 # Other Resources
 
@@ -29,8 +24,8 @@ Some partial work by rgpayne to decode animation files is at https://github.com/
 
 # Community
 
-Tactical Gaming / AllR6
-https://discord.gg/PfJMHXj
+[[Rainbow Redux Discord|https://discord.gg/YygR4S8]]
 
-Team Rainbow
-https://discord.gg/b29gayS
+[[Tactical Gaming / AllR6 Discord|https://discord.gg/PfJMHXj]]
+
+[[Team Rainbow Discord|https://discord.gg/b29gayS]]
