@@ -14,9 +14,9 @@ Complete means that files are fully read, all variables are understood.
 
 | Working | Complete | Extension | Type   | Details |
 |---------|----------|-----------|--------|---------|
-| [x]     | 100%     | [[RSB|FileFormats RSBImage]]       | Binary | Red Storm Bitmap |
+| [x]     | 100%     | RSB       | Binary | Red Storm Bitmap |
 | [x]     | 100%     | CXP       | Text   | Texture/Material metadata such as color keying and animation properties |
-| [x]     | 95%      | [[SOB|FileFormats SOBMesh]]       | Binary | Static objects. Mainly used in R6, amd appears to be leftovers in RS. **S**herman **OB**jects? |
+| [x]     | 95%      | SOB       | Binary | Static objects. Mainly used in R6, amd appears to be leftovers in RS. **S**herman **OB**jects? |
 | [ ]     |          | ROB       | Binary | Static objects. Used in RS. **R**ommel **OB**jects? |
 | [ ]     |          | QOB       |Binary  | Static objects |
 | [ ]     |          | KMP       |Binary  | Unknown |
