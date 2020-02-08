@@ -35,3 +35,5 @@ To convert from RSE engines to blender perform the following steps:
 To convert from RSE engines to Unreal perform the following steps:
 
 1. Rotate on the X axis by 90 degrees
+
+https://twitter.com/timsweeneyepic/status/952661474501111808?lang=en
