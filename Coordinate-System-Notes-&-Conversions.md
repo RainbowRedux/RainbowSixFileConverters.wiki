@@ -35,5 +35,3 @@ To convert from RSE engines to blender perform the following steps:
 To convert from RSE engines to Unreal perform the following steps:
 
 1. Rotate on the X axis by 90 degrees
-
-This needs to be verified once opening Rogue Spear maps in the Rommel editor and achieving the same in blender
